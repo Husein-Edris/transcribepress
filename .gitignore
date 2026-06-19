@@ -3,3 +3,4 @@ node_modules/
 *.log
 *.zip
 .claude.local.md
+HANDOVER.md
