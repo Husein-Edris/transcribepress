@@ -1,5 +1,7 @@
 # TranscribePress
 
+![TranscribePress](assets/cover.png)
+
 Private, on-device audio & video transcription for WordPress. Whisper AI runs **in your browser** (WebGPU/WASM via [transformers.js](https://github.com/huggingface/transformers.js)) — media files never leave your machine; only the text is saved.
 
 This plugin is the WordPress successor of a local Python/Flask + Whisper app, rebuilt so it needs **no Python, no ffmpeg, and no server resources**.
